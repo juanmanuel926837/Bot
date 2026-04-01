@@ -1,0 +1,16 @@
+{
+  "name": "grok-bot",
+  "version": "1.0.0",
+  "description": "WhatsApp bot con Grok para Termux",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "latest",
+    "@hapi/boom": "latest",
+    "axios": "latest",
+    "pino": "latest",
+    "qrcode-terminal": "latest"
+  }
+}
